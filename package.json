@@ -1,0 +1,12 @@
+{
+  "name": "local-atlas-demo",
+  "version": "0.0.1",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@0q/atlas-local": "^0.0.3"
+  }
+}
